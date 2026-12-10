@@ -41,6 +41,10 @@ cli_format.IndexVector <- function(x, style = NULL, ...) {
 #' @param ... Additional fields to store in the condition
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @return If `signal` is `TRUE` (the default), the error is signalled and the
+#'   function does not return. Otherwise the unsignalled error condition: a list
+#'   of class `c(class, "ErrorStablehlo", "error", "condition")` that holds
+#'   the `call` and the fields passed in `...`.
 #' @export
 error_stablehlo <- function(
   call = sys.call(-1)[1L],
@@ -91,6 +95,8 @@ to_one_based.default <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorDimensionUniqueness
+#' @template return_error
 #' @export
 error_dimension_uniqueness <- function(
   arg,
@@ -134,6 +140,8 @@ to_one_based.ErrorDimensionUniqueness <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorIndexOutOfBounds
+#' @template return_error
 #' @export
 error_index_out_of_bounds <- function(
   arg,
@@ -182,6 +190,8 @@ to_one_based.ErrorIndexOutOfBounds <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorPermuteIndex
+#' @template return_error
 #' @export
 error_permute_index <- function(
   arg,
@@ -228,6 +238,8 @@ to_one_based.ErrorPermuteIndex <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorUnexpectedListType
+#' @template return_error
 #' @export
 error_unexpected_list_type <- function(
   arg,
@@ -282,6 +294,8 @@ to_one_based.ErrorUnexpectedListType <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorUnequalTypes
+#' @template return_error
 #' @export
 error_unequal_types <- function(
   arg1,
@@ -331,6 +345,8 @@ to_one_based.ErrorUnequalTypes <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorIndicesNotSorted
+#' @template return_error
 #' @export
 error_indices_not_sorted <- function(
   arg,
@@ -374,6 +390,8 @@ to_one_based.ErrorIndicesNotSorted <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorIndexInSet
+#' @template return_error
 #' @export
 error_index_in_set <- function(
   arg1,
@@ -425,6 +443,8 @@ to_one_based.ErrorIndexInSet <- function(x, ...) {
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorDimSizeMismatch
+#' @template return_error
 #' @export
 error_dim_size_mismatch <- function(
   arg1,

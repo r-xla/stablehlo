@@ -19,6 +19,11 @@ The shape of the constant.}
 \item{...}{(any)
 Additional arguments.}
 }
+\value{
+(\code{\link{Constant}})\cr
+A list of class \code{"Constant"} with elements \code{data}, the value, and \code{type},
+its \code{TensorType}.
+}
 \description{
 Convert R value to Constant.
 }

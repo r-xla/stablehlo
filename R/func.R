@@ -108,6 +108,9 @@ repr.FuncOutputs <- function(x, ...) {
 #' @description
 #' This represents the id of a function.
 #' @param id The id of the function.
+#' @return (`FuncId`)\cr
+#'   A list of class `"FuncId"` with the element `id`, the name under which
+#'   the function appears in the program (e.g. `@main`).
 #' @export
 FuncId <- function(id = "main") {
   checkmate::assert_string(id)

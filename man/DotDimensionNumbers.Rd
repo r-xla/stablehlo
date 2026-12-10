@@ -13,6 +13,12 @@ The contracting dimensions.}
 \item{batching_dims}{(\code{integer()} | \code{NULL})\cr
 The batching dimensions.}
 }
+\value{
+(\code{DotDimensionNumbers})\cr
+A list of class \code{"DotDimensionNumbers"} with elements \code{contracting_dims}
+and \code{batching_dims}, which \code{\link[=hlo_dot_general]{hlo_dot_general()}} renders as the
+\code{dot_dimension_numbers} attribute of the operation.
+}
 \description{
 Represents the dot dimension numbers.
 }

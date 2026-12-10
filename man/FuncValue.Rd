@@ -13,6 +13,12 @@ FuncValue(value_id, value_type, func)
 
 \item{func}{The function the variable belongs to.}
 }
+\value{
+(\code{FuncValue})\cr
+A list of class \code{"FuncValue"} with elements \code{value_id}, \code{value_type} and
+\code{func}: a value of the function \code{func} that can be passed to the \verb{hlo_*()}
+operations or returned with \code{\link[=hlo_return]{hlo_return()}}.
+}
 \description{
 This represents a variable within a function.
 }

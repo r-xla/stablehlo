@@ -31,6 +31,10 @@ render_constant <- function(value_id, const_value) {
 #'   The shape
 #' @param ... (any)\cr
 #'   Additional arguments.
+#' @return `hlo_scalar()`, `hlo_tensor()` and `hlo_empty()` return a
+#'   [`FuncValue`], the constant added to `func`.
+#'   `infer_types_constant()` returns a `ValueTypes` list holding the
+#'   [`ValueType`] of the constant.
 #' @export
 #' @examples
 #' hlo_scalar(1L, dtype = "i32", func = Func())

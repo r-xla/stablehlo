@@ -40,6 +40,10 @@ OpScatter <- new_Op("OpScatter", "scatter", render = render_scatter)
 #'   Maps scatter dimensions to operand dimensions.
 #' @param index_vector_dim (`integer(1)`)\cr
 #'   The index vector dimension.
+#' @return (`ScatterDimensionNumbers`)\cr
+#'   A list of class `"ScatterDimensionNumbers"` with one integer element per
+#'   argument, which [hlo_scatter()] renders as the
+#'   `scatter_dimension_numbers` attribute of the operation.
 #' @export
 ScatterDimensionNumbers <- function(
   update_window_dims,

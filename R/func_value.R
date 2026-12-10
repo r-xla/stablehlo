@@ -9,6 +9,10 @@ NULL
 #' @param value_id The name of the variable.
 #' @param value_type The type of the variable.
 #' @param func The function the variable belongs to.
+#' @return (`FuncValue`)\cr
+#'   A list of class `"FuncValue"` with elements `value_id`, `value_type` and
+#'   `func`: a value of the function `func` that can be passed to the `hlo_*()`
+#'   operations or returned with [hlo_return()].
 #' @export
 FuncValue <- function(value_id, value_type, func) {
   structure(

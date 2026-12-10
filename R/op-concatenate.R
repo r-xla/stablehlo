@@ -10,6 +10,8 @@ OpConcatenate <- new_Op("OpConcatenate", "concatenate")
 #' @param call (`call` or `NULL`)\cr Call that generated the error
 #' @param class (`character()`)\cr Additional classes to prepend
 #' @param signal (`logical(1)`)\cr Whether to signal the error (default TRUE)
+#' @templateVar error_class ErrorConcatenateShapes
+#' @template return_error
 #' @export
 error_concatenate_shapes <- function(
   dimensions,

@@ -54,6 +54,12 @@ The input tensor(s) to apply the reduction to.}
 \item{init_values}{(\code{list()} of \code{\link{FuncValue}})\cr
 The initial value(s) for the reduction. Must be 0-D tensors.}
 }
+\value{
+\code{hlo_reduce_window()} returns a \code{\link{FuncValue}} for a single input
+and a \code{list()} of \code{\link{FuncValue}}s, one per input, otherwise.
+\code{infer_types_reduce_window()} returns a \code{ValueTypes} list with the
+\code{\link{ValueType}} of each result.
+}
 \description{
 See the \code{reduce_window} section of the
 \href{https://openxla.org/stablehlo/spec}{StableHLO specification} for details.

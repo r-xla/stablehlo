@@ -11,6 +11,11 @@ ValueType(type, shape = NULL)
 
 \item{shape}{The shape of the value (only used when type is character).}
 }
+\value{
+(\code{ValueType})\cr
+A list of class \code{"ValueType"} with the element \code{type}, the
+\code{TensorType} or \code{TokenType} of a value.
+}
 \description{
 This represents the type of a value.
 }

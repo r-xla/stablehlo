@@ -204,6 +204,8 @@ hlo_fn <- function(
 #'   Per default, uses the last function created with [`hlo_func`].
 #' @param alias (`integer(1)` or `NULL`)\cr
 #'   If integer, marks this input as alias with the given output index (0-based).
+#' @return ([`FuncValue`])\cr
+#'   The new input of `func`, which is also appended to `func$inputs`.
 #' @export
 #' @examples
 #' func <- hlo_func()

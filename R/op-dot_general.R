@@ -285,6 +285,10 @@ infer_types_dot_general <- function(
 #'   The contracting dimensions.
 #' @param batching_dims (`integer()` | `NULL`)\cr
 #'   The batching dimensions.
+#' @return (`DotDimensionNumbers`)\cr
+#'   A list of class `"DotDimensionNumbers"` with elements `contracting_dims`
+#'   and `batching_dims`, which [hlo_dot_general()] renders as the
+#'   `dot_dimension_numbers` attribute of the operation.
 #' @export
 DotDimensionNumbers <- function(contracting_dims, batching_dims = NULL) {
   structure(

@@ -38,6 +38,10 @@ OpGather <- new_Op("OpGather", "gather", render = render_gather)
 #'   Maps start indices to operand dimensions.
 #' @param index_vector_dim (`integer(1)`)\cr
 #'   The index vector dimension.
+#' @return (`GatherDimensionNumbers`)\cr
+#'   A list of class `"GatherDimensionNumbers"` with one integer element per
+#'   argument, which [hlo_gather()] renders as the `dimension_numbers`
+#'   attribute of the operation.
 #' @export
 GatherDimensionNumbers <- function(
   offset_dims,

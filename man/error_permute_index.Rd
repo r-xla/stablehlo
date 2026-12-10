@@ -26,6 +26,13 @@ error_permute_index(
 
 \item{signal}{(\code{logical(1)})\cr Whether to signal the error (default TRUE)}
 }
+\value{
+If \code{signal} is \code{TRUE} (the default), the error is signalled and the
+function does not return. Otherwise the unsignalled error condition: a list
+of class \code{c(class, "ErrorPermuteIndex", "ErrorStablehlo", "error", "condition")}
+that holds the \code{call} and the other arguments as fields, from which
+\code{\link[=conditionMessage]{conditionMessage()}} builds the error message.
+}
 \description{
 Error when permutation values are invalid (not a valid permutation of indices)
 }

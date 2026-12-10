@@ -32,6 +32,12 @@ Maps start indices to operand dimensions.}
 \item{index_vector_dim}{(\code{integer(1)})\cr
 The index vector dimension.}
 }
+\value{
+(\code{GatherDimensionNumbers})\cr
+A list of class \code{"GatherDimensionNumbers"} with one integer element per
+argument, which \code{\link[=hlo_gather]{hlo_gather()}} renders as the \code{dimension_numbers}
+attribute of the operation.
+}
 \description{
 Represents the gather dimension numbers.
 }

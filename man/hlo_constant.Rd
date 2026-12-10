@@ -33,6 +33,12 @@ Per default, uses the last function created with \code{\link{hlo_func}} or \code
 \item{shape}{(\code{integer()})\cr
 The shape}
 }
+\value{
+\code{hlo_scalar()}, \code{hlo_tensor()} and \code{hlo_empty()} return a
+\code{\link{FuncValue}}, the constant added to \code{func}.
+\code{infer_types_constant()} returns a \code{ValueTypes} list holding the
+\code{\link{ValueType}} of the constant.
+}
 \description{
 Create either a "scalar" (\code{\link{hlo_scalar}}) or tensor (\code{\link{hlo_tensor}}) constant.
 Strictly speaking, stableHLO "scalars" are simply tensors with 0 dimensions.

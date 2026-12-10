@@ -121,6 +121,9 @@ print.TokenType <- function(x, ...) {
 #' This represents the type of a value.
 #' @param type The type of the value (TensorType or TokenType).
 #' @param shape The shape of the value (only used when type is character).
+#' @return (`ValueType`)\cr
+#'   A list of class `"ValueType"` with the element `type`, the
+#'   `TensorType` or `TokenType` of a value.
 #' @export
 ValueType <- function(type, shape = NULL) {
   # A DataType is itself a character vector, so exclude it from the

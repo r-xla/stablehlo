@@ -128,6 +128,9 @@ repr.Constant <- function(x, simplify_dense = TRUE, ...) {
 #'   The shape of the constant.
 #' @param ... (any)
 #'   Additional arguments.
+#' @return ([`Constant`])\cr
+#'   A list of class `"Constant"` with elements `data`, the value, and `type`,
+#'   its `TensorType`.
 #' @export
 r_to_constant <- function(value, dtype = NULL, shape, ...) {
   UseMethod("r_to_constant")

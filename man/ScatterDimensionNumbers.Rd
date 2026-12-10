@@ -32,6 +32,12 @@ Maps scatter dimensions to operand dimensions.}
 \item{index_vector_dim}{(\code{integer(1)})\cr
 The index vector dimension.}
 }
+\value{
+(\code{ScatterDimensionNumbers})\cr
+A list of class \code{"ScatterDimensionNumbers"} with one integer element per
+argument, which \code{\link[=hlo_scatter]{hlo_scatter()}} renders as the
+\code{scatter_dimension_numbers} attribute of the operation.
+}
 \description{
 Represents the scatter dimension numbers.
 }

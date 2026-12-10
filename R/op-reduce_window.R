@@ -254,6 +254,10 @@ hlo_reduce_window_impl <- hlo_fn(OpReduceWindow, infer_types_reduce_window)
 #'   each dimension.
 #' @param body (`Func`)\cr
 #'   The reduction function to apply to each window.
+#' @return `hlo_reduce_window()` returns a [`FuncValue`] for a single input
+#'   and a `list()` of [`FuncValue`]s, one per input, otherwise.
+#'   `infer_types_reduce_window()` returns a `ValueTypes` list with the
+#'   [`ValueType`] of each result.
 #' @export
 hlo_reduce_window <- function(
   inputs,

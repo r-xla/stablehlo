@@ -1,13 +1,7 @@
-# stablehlo (development version)
-
-* `hlo_custom_call()` accepts opaque string backend configurations.
-
 # stablehlo 0.7.0
 
 * Initial CRAN release and minor fixes.
-
-# stablehlo 0.6.0
-
+* `hlo_custom_call()` accepts opaque string backend configurations.
 * Bugfix: `format_double()` formats R's `NA_real_` as a NaN, instead of as `NA`,
   which the StableHLO parser rejects.
 

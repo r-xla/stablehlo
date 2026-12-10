@@ -27,6 +27,10 @@ Per default, uses the last function created with \code{\link{hlo_func}}.}
 \item{alias}{(\code{integer(1)} or \code{NULL})\cr
 If integer, marks this input as alias with the given output index (0-based).}
 }
+\value{
+(\code{\link{FuncValue}})\cr
+The new input of \code{func}, which is also appended to \code{func$inputs}.
+}
 \description{
 Create a input to a function
 }

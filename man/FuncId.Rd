@@ -9,6 +9,11 @@ FuncId(id = "main")
 \arguments{
 \item{id}{The id of the function.}
 }
+\value{
+(\code{FuncId})\cr
+A list of class \code{"FuncId"} with the element \code{id}, the name under which
+the function appears in the program (e.g. \verb{@main}).
+}
 \description{
 This represents the id of a function.
 }
